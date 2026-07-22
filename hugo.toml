@@ -1,4 +1,4 @@
-baseURL = "https://dd-4.netlify.app/"
+baseURL = "https://dd2.netlify.app/"
 locale = "en-us"
 title = "Dashboard Deluxe 2"
 disableHugoGeneratorInject = true
