@@ -10,7 +10,7 @@ The site owner — a daily power user who opens dozens of bookmarks across work,
 
 ## Product Purpose
 
-Dashboard Deluxe 3 is a personal link launcher: one scrollable page of categorized shortcuts to websites and resources. Success means finding and opening any link in under five seconds, with keyboard search (`/`) as the primary accelerator. Content lives in markdown and YAML so links stay editable without touching layout code.
+Dashboard Deluxe 2 is a personal link launcher: one scrollable page of categorized shortcuts to websites and resources. Success means finding and opening any link in under five seconds, with keyboard search (`/`) as the primary accelerator. Content lives in markdown and YAML so links stay editable without touching layout code.
 
 ## Brand Personality
 

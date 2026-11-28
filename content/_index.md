@@ -1,3 +1,3 @@
 ---
-title: Dashboard Deluxe 3
+title: Dashboard Deluxe 2
 ---
