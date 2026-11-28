@@ -155,7 +155,7 @@ nba_advanced:
   base: https://www.nba.com/stats/players/advanced
   groups:
     leaders:
-      template: CF=GP_RANK*LE*300:MIN_RANK*LE*300&PerMode=PerGame&SeasonType=Regular%20Season&dir=A&sort={sort}
+      template: CF=GP_RANK*LE*250:MIN_RANK*LE*250&PerMode=PerGame&SeasonType=Regular%20Season&dir=A&sort={sort}
       keys: [sort]
       items:
         - id: pie
@@ -164,8 +164,19 @@ nba_advanced:
         - id: net
           title: Net Rating
           values: [NET_RATING]
-        - id: fantasy
-          title: Fantasy Points
+
+nba_traditional:
+  base: https://www.nba.com/stats/players/traditional
+  groups:
+    leaders:
+      template: CF=GP_RANK*LE*250:MIN_RANK*LE*250&SeasonType=Regular%20Season&TeamID=0&dir=A&sort={sort}
+      keys: [sort]
+      items:
+        - id: plus_minus
+          title: Plus Minus
+          values: [PLUS_MINUS]
+        - id: nba_fantasy_pts
+          title: Total Fantasy Points
           values: [NBA_FANTASY_PTS]
 
 nba_spurs:
