@@ -54,6 +54,15 @@
       "provider": "cursoride",
       "last_updated": "2026-07-22T10:14:29Z"
     },
+    "ba0bbf93-3363-49f2-9601-896597ac5b48": {
+      "user_message_count": 1,
+      "agent_message_count": 61,
+      "start_timestamp": "2026-12-13T10:54:34+08:00",
+      "end_timestamp": "2026-12-13T10:54:34+08:00",
+      "markdown_size_bytes": 84584,
+      "provider": "cursoride",
+      "last_updated": "2026-12-13T02:56:13Z"
+    },
     "ba457003-ac07-4237-ace9-6dda0ac0b2a7": {
       "user_message_count": 1,
       "agent_message_count": 15,
