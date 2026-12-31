@@ -1,51 +1,73 @@
-# Hugo build output and cache
-/public
-/resources
-/resources/_gen/
-/assets/jsconfig.json
+# Hugo — build output and caches (CI/Pages run `npm run build` → public/)
+/public/
+/resources/
 .hugo_build.lock
 hugo_stats.json
+/assets/jsconfig.json
+.sass-cache/
 
 # Node
-/node_modules
+node_modules/
+.npm/
+*.tsbuildinfo
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+lerna-debug.log*
 
-# Python (validators in scripts/)
+# Python (scripts/validators)
 __pycache__/
 *.py[cod]
+*$py.class
+.Python
 .venv/
 venv/
+.env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
 
-# Cloudflare / Netlify local tooling
+# Cloudflare Pages / Wrangler
 .wrangler/
+.dev.vars
+
+# Netlify local
 .netlify/
 
-# Environment and secrets
+# Secrets and local env
 .env
 .env.*
 !.env.example
+*.pem
+*.key
 
-# OS and editor noise
+# OS
 .DS_Store
+.AppleDouble
+.LSOverride
 Thumbs.db
+ehthumbs.db
+Desktop.ini
+.directory
+
+# Editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
 *.swp
 *~
 
 # SpecStory (local chat history)
 .specstory/
 
-# IDE
-.idea/
-.vscode/
-*.sublime-project
-*.sublime-workspace
-
-# Local scratch
+# Scratch / logs
 .tmp/
 .temp/
+dist/
+coverage/
 *.backup
 *.bak
 *.log
